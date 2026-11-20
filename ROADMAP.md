@@ -8,8 +8,8 @@ I split it into 3 categories:
 Every suggestion that I will see from you and accept will appear here.
 Thanks for helping me!
 Languages:
-[] Polish Translation
+[] Polish Translation, menu of languages
 Features:
-[] Menu to change number of digits and number of guesses
+[] Easy, normal, and hard difficulties
 Bugfixes:
 [] None yet, game works!
