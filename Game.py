@@ -43,7 +43,7 @@ def getClues(guess, secretNum):
         return " ".join(clues)
 
 def main():
-    global START, NUMBER_TEXT, GUESS_TEXT, ATTEMPT_TEXT, TRIES_FAIL, SECRET_NUM_REVEAL, PLAY_AGAIN, THANKS, WIN, FERMI, PICO, BAGELS
+    global START, NUMBER_TEXT, GUESS_TEXT, ATTEMPT_TEXT, TRIES_FAIL, SECRET_NUM_REVEAL, PLAY_AGAIN, THANKS, WIN, FERMI, PICO, BAGELS, Y
     print("Select a language:")
     print("1 - English")
     print("2 - Polski")
@@ -77,6 +77,7 @@ Na przykład, jeżeli tajemna liczba to 248 a zgadniesz 843,
         FERMI = "Fermi"
         PICO = "Piko"
         BAGELS = "Bajgle"
+        Y = "t"
     else:
         START = """The Bagels Game, logic deduction game.
 Author: User9290, modifing project from Al Sweigart's book "Big Book Of Small Python Projects"
@@ -101,6 +102,7 @@ clue will be Fermi Pico."""
         FERMI = "Fermi"
         PICO = "Pico"
         BAGELS = "Bagels"
+        Y = "y"
 
     print(START.format(NUM_DIGITS))
 
@@ -130,7 +132,7 @@ clue will be Fermi Pico."""
 
         #Ask the player if they want to play again.
         print(PLAY_AGAIN)
-        if not input('> ').lower().startswith("y"):
+        if not input('> ').lower().startswith(Y):
             break
     print(THANKS)
 
