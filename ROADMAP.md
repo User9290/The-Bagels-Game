@@ -12,4 +12,4 @@ Languages:
 Features:
 [] Easy, normal, and hard difficulties
 Bugfixes:
-[] None yet, game works!
+None yet, game works!
