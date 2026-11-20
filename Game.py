@@ -43,7 +43,7 @@ def getClues(guess, secretNum):
         return " ".join(clues)
 
 def main():
-    global START, NUMBER_TEXT, GUESS_TEXT, ATTEMPT_TEXT, TRIES_FAIL, SECRET_NUM_REVEAL, PLAY_AGAIN, THANKS, WIN, FERMI, PICO, BAGELS, Y
+    global START, NUMBER_TEXT, GUESS_TEXT, ATTEMPT_TEXT, TRIES_FAIL, SECRET_NUM_REVEAL, PLAY_AGAIN, THANKS, WIN, FERMI, PICO, BAGELS, Y, DIFF_TEXT, DIFFICULTY, NUM_DIGITS, MAX_GUESSES
     print("Select a language:")
     print("1 - English")
     print("2 - Polski")
@@ -78,6 +78,10 @@ Na przykład, jeżeli tajemna liczba to 248 a zgadniesz 843,
         PICO = "Piko"
         BAGELS = "Bajgle"
         Y = "t"
+        DIFF_TEXT = """Wybierz poziom trudności:
+1 - Łatwy - 3 cyfry, 15 prób
+2 - Normalny - 3 cyfry, 10 prób
+3 - Trudny - 4 cyfry, 10 prób"""
     else:
         START = """The Bagels Game, logic deduction game.
 Author: User9290, modifing project from Al Sweigart's book "Big Book Of Small Python Projects"
@@ -103,6 +107,23 @@ clue will be Fermi Pico."""
         PICO = "Pico"
         BAGELS = "Bagels"
         Y = "y"
+        DIFF_TEXT = """Choose the difficulty:
+1 - Easy - 3 digits, 15 tries
+2 - Normal - 3 digits, 10 tries
+3 - Hard - 4 digits, 10 tries"""
+
+    print(DIFF_TEXT)
+    DIFFICULTY = input("> ").strip()
+
+    if DIFFICULTY == "1":
+        NUM_DIGITS = 3
+        MAX_GUESSES = 15
+    elif DIFFICULTY == "2":
+        NUM_DIGITS = 3
+        MAX_GUESSES = 10
+    else:
+        NUM_DIGITS = 4
+        MAX_GUESSES = 10
 
     print(START.format(NUM_DIGITS))
 

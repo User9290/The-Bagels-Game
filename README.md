@@ -5,6 +5,7 @@ So, I am new to GitHub, and I am here just to learn and have some fun. I am also
 
 # What is even this
 So, The Bagels Game is fun, but a rather unknown (Where I live, no one knows it) number guessing game. It involves randomly guessing numbers and relying on the hints you get.
+Bagels is a version of the folk game Bulls and Cows.
 Computer thinks about a 3-digit number (If you want a menu or something to change number of digits, let me know, i will do my best to add it in future.) 
 You guess a number, and you get one or two out of three clues:
 - Pico,
