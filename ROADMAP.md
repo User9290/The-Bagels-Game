@@ -8,8 +8,10 @@ I split it into 3 categories:
 Every suggestion that I will see from you and accept will appear here.
 Thanks for helping me!
 Languages:
-[] Polish Translation, menu of languages
+[X] Polish Translation, menu of languages
 Features:
-[] Easy, normal, and hard difficulties
+[X] Easy, normal, and hard difficulties
 Bugfixes:
-None yet, game works!
+[] Block wasting attempts on non-3-digit numbers
+[] Add text for text input instead of number so it's usable
+[] Add 2-clues working limit

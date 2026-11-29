@@ -3,8 +3,8 @@ A logic deduction game, where you have to guess the number based on clues."""
 
 import random
 
-NUM_DIGITS = 3 #I will try to make this number changable from level of UI.
-MAX_GUESSES = 10 #And this number too.
+NUM_DIGITS = 3 #Difficulty is already there,
+MAX_GUESSES = 10 #But maybe I will make these variables as changable as I can?
 LANGUAGE = 0
 
 def getSecretNum():
@@ -65,8 +65,8 @@ Kiedy mówię:    To znaczy:
     Fermi       Jedna cyfra jest poprawna i w poprawnej pozycji.
     Bajgle      Żadna cyfra nie jest poprawna.
 Na przykład, jeżeli tajemna liczba to 248 a zgadniesz 843,
- to wzkazówka będzie brzmieć Fermi Piko."""
-        NUMBER_TEXT = "Mam na myśli liczbę."
+ to wskazówka będzie brzmieć Fermi Piko."""
+        NUMBER_TEXT = "Pomyślałem liczbę."
         GUESS_TEXT = "Masz {} prób, by odgadnąć, jaka to liczba."
         ATTEMPT_TEXT = "Próba #{}: "
         TRIES_FAIL = "Skończyły ci się próby."
@@ -84,7 +84,7 @@ Na przykład, jeżeli tajemna liczba to 248 a zgadniesz 843,
 3 - Trudny - 4 cyfry, 10 prób"""
     else:
         START = """The Bagels Game, logic deduction game.
-Author: User9290, modifing project from Al Sweigart's book "Big Book Of Small Python Projects"
+Author: User9290, modifying project from Al Sweigart's book "Big Book Of Small Python Projects"
 
 I think about {}-digit number, and in this number no digit repeats.
 Try to guess it. After each guess, I will give you clues. Here are the list of every clue you get.
